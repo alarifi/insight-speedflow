@@ -3,7 +3,9 @@
 <img src="logo.png" alt="Insight SpeedFlow Logo" width="130" height="130" />
 
 # ⚡ Insight SpeedFlow
-### Real-Time Network Speed & Telemetry Monitor for Windows
+#[Official product page · صفحة البرنامج الرسمية](https://software.insight-ye.com/software/insight-speedflow)
+
+## Real-Time Network Speed & Telemetry Monitor for Windows
 **Version 1.12 — Fast, Lightweight & Accurate**
 
 [![Version](https://img.shields.io/badge/Version-1.12-0078D4.svg?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/alarifi/insight-speedflow/releases/tag/v1.12)
