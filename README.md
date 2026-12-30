@@ -4,8 +4,8 @@
   <p><strong>Real-Time Windows Network Speed & Adapter Traffic Monitor</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-speedflow">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/insight-speedflow/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -30,8 +30,8 @@ Displays live upload/download throughput on your desktop without consuming bandw
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [Insight_Speed_Flow_Setup_1.12.exe](https://github.com/alarifi/insight-speedflow/releases/download/v1.12/Insight_Speed_Flow_Setup_1.12.exe) | 27.16 MB (28,475,074 bytes) | `7f2b4799a977f86cbddbae33f2f009b7442e0bfd754201a569e27099c327f5af` |
-| **Portable ZIP** | [Insight_SpeedFlow_Portable_1.12.zip](https://github.com/alarifi/insight-speedflow/releases/download/v1.12/Insight_SpeedFlow_Portable_1.12.zip) | 33.90 MB (35,549,438 bytes) | `6927fe6aa7bcee6918d5ea9f55be9b2b8536652976a3225d336642283454108d` |
+| **Setup Installer** | Insight_Speed_Flow_Setup_1.12.exe | 27.16 MB (28,475,074 bytes) | `7f2b4799a977f86cbddbae33f2f009b7442e0bfd754201a569e27099c327f5af` |
+| **Portable ZIP** | Insight_SpeedFlow_Portable_1.12.zip | 33.90 MB (35,549,438 bytes) | `6927fe6aa7bcee6918d5ea9f55be9b2b8536652976a3225d336642283454108d` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -57,5 +57,9 @@ No, it reads local Windows network interface counters.
 - **Privacy:** Reads local network adapter counters without external telemetry.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-speedflow](https://software.insight-ye.com/software/insight-speedflow)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/insight-speedflow/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
+
+---
+
+<div align="center"><strong>If you find this project useful, please consider starring this repository and sharing your feedback!</strong></div>
